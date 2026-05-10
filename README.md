@@ -1,7 +1,4 @@
 
-
-
-
 ## Sentiment Analysis of Social Media Posts Using Machine Learning
 
 This project implements an end-to-end machine learning pipeline for automatically classifying social media posts as **positive** or **negative** — helping businesses monitor public sentiment and manage brand reputation at scale.

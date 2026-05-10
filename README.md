@@ -24,7 +24,7 @@ Logistic Regression with TF-IDF unigram and bigram features achieved the best pe
 - Jupyter Notebook
 
 ### Dataset
-[Sentiment-140 on Kaggle](https://www.kaggle.com/datasets/kazanova/sentiment140) — not included in this repo due to size.
+[Sentiment-140 on Kaggle](https://www.kaggle.com/datasets/kazanova/sentiment140)
 
 ### Course
 COSC 674 — Bowie State University
